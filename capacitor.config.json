@@ -3,9 +3,10 @@
   "appName": "Selah",
   "webDir": "www",
   "server": {
-    "url": "https://ais-dev-ssm4xniz3cfzrr7gyyus3d-769576462462.europe-west2.run.app",
+    "url": "https://ais-pre-ssm4xniz3cfzrr7gyyus3d-769576462462.europe-west2.run.app",
     "cleartext": false,
-    "androidScheme": "https"
+    "androidScheme": "https",
+    "allowNavigation": ["*.run.app"]
   },
   "android": {
     "backgroundColor": "#1a73e8",
